@@ -1,0 +1,504 @@
+{
+  "Base (no fine-tuning)": {
+    "run": "Base (no fine-tuning)",
+    "method": "none",
+    "rank": 0,
+    "trainable_params": 0,
+    "total_params": 1543714304,
+    "trainable_pct": 0.0,
+    "weights_gb": 2.883636474609375,
+    "peak_mem_gb": 4.0626983642578125,
+    "train_minutes": 0.0,
+    "adapter_mb": 0.0,
+    "losses": [],
+    "base_precision": "bf16",
+    "eval_seconds": 50.236689916000614,
+    "sec_per_query": 0.25118344958000305,
+    "gen_tok_per_sec": 122.57973226931595,
+    "json_valid_count": 198,
+    "tool_correct_count": 150,
+    "full_match_count": 132,
+    "json_valid": 0.99,
+    "tool_acc": 0.75,
+    "full_match": 0.66,
+    "hallucinated_fn_rate": 0.005,
+    "unnecessary_call_rate": 0.96,
+    "missed_call_rate": 0.0,
+    "n_test": 200
+  },
+  "LoRA r=8": {
+    "run": "LoRA r=8",
+    "method": "lora",
+    "rank": 8,
+    "trainable_params": 9232384,
+    "total_params": 1552946688,
+    "trainable_pct": 0.5945074657965335,
+    "weights_gb": 2.930511474609375,
+    "peak_mem_gb": 30.625335693359375,
+    "train_minutes": 16.008191146516644,
+    "losses": [
+      [
+        10,
+        0.12615494728088378
+      ],
+      [
+        20,
+        0.034248346090316774
+      ],
+      [
+        30,
+        0.031789550185203554
+      ],
+      [
+        40,
+        0.018508847057819366
+      ],
+      [
+        50,
+        0.01236310824751854
+      ],
+      [
+        60,
+        0.014926138520240783
+      ],
+      [
+        70,
+        0.013617466390132903
+      ],
+      [
+        80,
+        0.015218204259872437
+      ],
+      [
+        90,
+        0.014090797305107117
+      ],
+      [
+        100,
+        0.01293274462223053
+      ],
+      [
+        110,
+        0.01974729299545288
+      ]
+    ],
+    "base_precision": "bf16",
+    "adapter_mb": 35.26789855957031,
+    "eval_seconds": 56.445831708002515,
+    "sec_per_query": 0.28222915854001257,
+    "gen_tok_per_sec": 91.02532187990718,
+    "json_valid_count": 200,
+    "tool_correct_count": 192,
+    "full_match_count": 182,
+    "json_valid": 1.0,
+    "tool_acc": 0.96,
+    "full_match": 0.91,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.14,
+    "missed_call_rate": 0.006666666666666667,
+    "n_test": 200
+  },
+  "QLoRA r=8": {
+    "run": "QLoRA r=8",
+    "method": "qlora",
+    "rank": 8,
+    "trainable_params": 9232384,
+    "total_params": 1552946688,
+    "trainable_pct": 0.5945074657965335,
+    "weights_gb": 1.9665069580078125,
+    "peak_mem_gb": 28.873001098632812,
+    "train_minutes": 16.498502226383366,
+    "losses": [
+      [
+        10,
+        0.08143092393875122
+      ],
+      [
+        20,
+        0.027864664793014526
+      ],
+      [
+        30,
+        0.02644264101982117
+      ],
+      [
+        40,
+        0.025591257214546203
+      ],
+      [
+        50,
+        0.015427102148532868
+      ],
+      [
+        60,
+        0.013784638047218323
+      ],
+      [
+        70,
+        0.014250394701957703
+      ],
+      [
+        80,
+        0.016123875975608826
+      ],
+      [
+        90,
+        0.01363927274942398
+      ],
+      [
+        100,
+        0.01495695561170578
+      ],
+      [
+        110,
+        0.02334846705198288
+      ]
+    ],
+    "base_precision": "4-bit NF4",
+    "adapter_mb": 35.26789855957031,
+    "eval_seconds": 81.03758629100048,
+    "sec_per_query": 0.4051879314550024,
+    "gen_tok_per_sec": 63.13119916514777,
+    "json_valid_count": 200,
+    "tool_correct_count": 194,
+    "full_match_count": 178,
+    "json_valid": 1.0,
+    "tool_acc": 0.97,
+    "full_match": 0.89,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.12,
+    "missed_call_rate": 0.0,
+    "n_test": 200
+  },
+  "DoRA r=8": {
+    "run": "DoRA r=8",
+    "method": "dora",
+    "rank": 8,
+    "trainable_params": 9877504,
+    "total_params": 1553591808,
+    "trainable_pct": 0.6357850208231788,
+    "weights_gb": 3.9746856689453125,
+    "peak_mem_gb": 47.217132568359375,
+    "train_minutes": 33.65706227570002,
+    "losses": [
+      [
+        10,
+        0.10071114301681519
+      ],
+      [
+        20,
+        0.03176266551017761
+      ],
+      [
+        30,
+        0.02745620608329773
+      ],
+      [
+        40,
+        0.015393517911434174
+      ],
+      [
+        50,
+        0.012997934222221374
+      ],
+      [
+        60,
+        0.016313646733760834
+      ],
+      [
+        70,
+        0.013873359560966492
+      ],
+      [
+        80,
+        0.01592144966125488
+      ],
+      [
+        90,
+        0.013393169641494751
+      ],
+      [
+        100,
+        0.013679037988185882
+      ],
+      [
+        110,
+        0.01896218806505203
+      ]
+    ],
+    "base_precision": "bf16",
+    "adapter_mb": 37.75450134277344,
+    "eval_seconds": 258.55857625000135,
+    "sec_per_query": 1.2927928812500067,
+    "gen_tok_per_sec": 19.871705957384474,
+    "json_valid_count": 200,
+    "tool_correct_count": 194,
+    "full_match_count": 184,
+    "json_valid": 1.0,
+    "tool_acc": 0.97,
+    "full_match": 0.92,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.12,
+    "missed_call_rate": 0.0,
+    "n_test": 200
+  },
+  "AdaLoRA r=12\u21928": {
+    "run": "AdaLoRA r=12\u21928",
+    "method": "adalora",
+    "rank": 8,
+    "trainable_params": 13850928,
+    "total_params": 1557565428,
+    "trainable_pct": 0.8892678118687672,
+    "weights_gb": 2.9590606689453125,
+    "peak_mem_gb": 30.988616943359375,
+    "train_minutes": 15.055709859016678,
+    "losses": [
+      [
+        10,
+        6.344293212890625
+      ],
+      [
+        20,
+        5.119545745849609
+      ],
+      [
+        30,
+        3.9530284881591795
+      ],
+      [
+        40,
+        3.0420284271240234
+      ],
+      [
+        50,
+        2.4622068405151367
+      ],
+      [
+        60,
+        2.148124885559082
+      ],
+      [
+        70,
+        1.8913713455200196
+      ],
+      [
+        80,
+        1.7955896377563476
+      ],
+      [
+        90,
+        1.6505245208740233
+      ],
+      [
+        100,
+        1.5866995811462403
+      ],
+      [
+        110,
+        1.5563341140747071
+      ]
+    ],
+    "base_precision": "bf16",
+    "effective_trainable_params": 9086752,
+    "rank_by_module_type": {
+      "q_proj": 217,
+      "k_proj": 219,
+      "v_proj": 228,
+      "o_proj": 252,
+      "gate_proj": 206,
+      "up_proj": 217,
+      "down_proj": 229
+    },
+    "rank_by_layer": {
+      "0": 45,
+      "1": 44,
+      "2": 60,
+      "3": 56,
+      "4": 53,
+      "5": 54,
+      "6": 59,
+      "7": 64,
+      "8": 63,
+      "9": 69,
+      "10": 67,
+      "11": 64,
+      "12": 65,
+      "13": 67,
+      "14": 74,
+      "15": 68,
+      "16": 69,
+      "17": 69,
+      "18": 70,
+      "19": 70,
+      "20": 46,
+      "21": 48,
+      "22": 48,
+      "23": 46,
+      "24": 33,
+      "25": 36,
+      "26": 32,
+      "27": 29
+    },
+    "init_r": 12,
+    "adapter_mb": 34.73262023925781,
+    "eval_seconds": 80.78887100000065,
+    "sec_per_query": 0.40394435500000325,
+    "gen_tok_per_sec": 75.57971691422635,
+    "json_valid_count": 197,
+    "tool_correct_count": 151,
+    "full_match_count": 133,
+    "json_valid": 0.985,
+    "tool_acc": 0.755,
+    "full_match": 0.665,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.92,
+    "missed_call_rate": 0.0,
+    "n_test": 200
+  },
+  "DoRA r=4": {
+    "run": "DoRA r=4",
+    "method": "dora",
+    "rank": 4,
+    "trainable_params": 5261312,
+    "total_params": 1548975616,
+    "trainable_pct": 0.33966396537516574,
+    "weights_gb": 3.9383087158203125,
+    "peak_mem_gb": 18.38671875,
+    "train_minutes": 47.26613607986674,
+    "losses": [
+      [
+        10,
+        0.11386798620223999
+      ],
+      [
+        20,
+        0.03520441949367523
+      ],
+      [
+        30,
+        0.03271166980266571
+      ],
+      [
+        40,
+        0.020158874988555908
+      ],
+      [
+        50,
+        0.01383030116558075
+      ],
+      [
+        60,
+        0.01595938950777054
+      ],
+      [
+        70,
+        0.014720825850963593
+      ],
+      [
+        80,
+        0.017743071913719176
+      ],
+      [
+        90,
+        0.014884863793849946
+      ],
+      [
+        100,
+        0.01317368596792221
+      ],
+      [
+        110,
+        0.019920706748962402
+      ]
+    ],
+    "grad_checkpointing": true,
+    "base_precision": "bf16",
+    "adapter_mb": 20.14484405517578,
+    "eval_seconds": 253.30527087500377,
+    "sec_per_query": 1.266526354375019,
+    "gen_tok_per_sec": 20.244347787498143,
+    "json_valid_count": 200,
+    "tool_correct_count": 192,
+    "full_match_count": 179,
+    "json_valid": 1.0,
+    "tool_acc": 0.96,
+    "full_match": 0.895,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.14,
+    "missed_call_rate": 0.006666666666666667,
+    "n_test": 200
+  },
+  "DoRA r=16": {
+    "run": "DoRA r=16",
+    "method": "dora",
+    "rank": 16,
+    "trainable_params": 19109888,
+    "total_params": 1562824192,
+    "trainable_pct": 1.2227791262652785,
+    "weights_gb": 4.0215606689453125,
+    "peak_mem_gb": 18.6171875,
+    "train_minutes": 47.46887024444998,
+    "losses": [
+      [
+        10,
+        0.08934013247489929
+      ],
+      [
+        20,
+        0.029518839716911317
+      ],
+      [
+        30,
+        0.02701655924320221
+      ],
+      [
+        40,
+        0.012542852759361267
+      ],
+      [
+        50,
+        0.01350296139717102
+      ],
+      [
+        60,
+        0.01666751950979233
+      ],
+      [
+        70,
+        0.013939076662063598
+      ],
+      [
+        80,
+        0.01653829514980316
+      ],
+      [
+        90,
+        0.013177824020385743
+      ],
+      [
+        100,
+        0.013634762167930603
+      ],
+      [
+        110,
+        0.018688693642616272
+      ]
+    ],
+    "grad_checkpointing": true,
+    "base_precision": "bf16",
+    "adapter_mb": 72.9737777709961,
+    "eval_seconds": 277.2472742910031,
+    "sec_per_query": 1.3862363714550157,
+    "gen_tok_per_sec": 18.481696576110497,
+    "json_valid_count": 200,
+    "tool_correct_count": 195,
+    "full_match_count": 184,
+    "json_valid": 1.0,
+    "tool_acc": 0.975,
+    "full_match": 0.92,
+    "hallucinated_fn_rate": 0.0,
+    "unnecessary_call_rate": 0.1,
+    "missed_call_rate": 0.0,
+    "n_test": 200
+  }
+}
